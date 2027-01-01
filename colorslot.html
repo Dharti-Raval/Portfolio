@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ColorSlot | Interactive exam scheduling</title>
+<link rel="stylesheet" href="style.css">
+<style>
+main{max-width:800px;margin:auto;padding:30px 6vw}
+h1{font-size:56px;margin:28px 0 16px}
+select{background:white;border:1px solid #76998f;border-radius:4px;padding:12px;font:inherit;color:inherit;width:100%;margin:6px 0 20px}
+label{display:block;margin-top:20px}
+li{margin:8px 0;list-style:none;padding:10px;background:#e0eee9;border-left:4px solid var(--red)}
+</style></head>
+<body><main><a href="./#projects">&larr; All projects</a>
+<h1>ColorSlot</h1>
+<p>Six exams, A through F. Each pair below shares a student and must meet in different time slots. Change the conflicts or the coloring rule to build a new timetable.</p>
+<label>Example<select id="example"><option>Crown graph</option><option>Odd cycle and one independent exam</option><option>All exams conflict</option></select></label>
+<p id="pairs"></p>
+<label>Algorithm<select id="algorithm"><option>Greedy</option><option>Welsh-Powell</option><option>DSATUR</option></select></label>
+<div aria-live="polite"><strong id="result"></strong><ul id="slots"></ul></div>
+<p class="note">This browser example follows the Python CLI's tie-breaking rules. These heuristics need not find the fewest possible slots. Try Greedy and DSATUR on the crown graph.</p>
+<a href="https://github.com/Dharti-Raval/ColorSlot#example-run">Python repository and CSV example &#8599;</a>
+<noscript>Enable JavaScript to calculate schedules.</noscript>
+<script src="colorslot.js"></script></main></body></html>
