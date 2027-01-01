@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A11yLens | Fix Lab</title>
+<link rel="stylesheet" href="style.css">
+<style>
+main{max-width:800px;margin:auto;padding:30px 6vw}
+h1{font-size:clamp(36px,9vw,56px);margin:28px 0 16px}
+select{background:white;border:1px solid #76998f;border-radius:4px;padding:12px;font:inherit;color:inherit;width:100%;margin:6px 0 20px}
+label{display:block;margin-top:20px}
+li{margin:8px 0;list-style:none;padding:10px;background:#e0eee9;border-left:4px solid var(--red)}
+</style></head>
+<body><main><a href="./#projects">&larr; All projects</a>
+<h1>A11yLens</h1>
+<p>Fix Lab &middot; Check a sample shop with axe-core, apply two accessibility fixes and compare the results. This browser demo only checks image alternatives and form labels.</p>
+<section id="shop" style="margin:24px 0;padding:22px;background:white;border:1px solid #ccd9d6" inert>
+<h2>Corner Shop</h2>
+<img id="gift" alt="Gift box" width="76" height="76" src="gift.svg">
+<p>Join the mailing list for weekly offers.</p>
+<label id="caption" for="email">Email address</label>
+<input id="email" type="email" style="width:100%;padding:10px">
+</section>
+<button class="btn btn-dark" id="scan">Run checks</button>
+<button class="btn btn-ghost" id="fix" disabled>Apply fixes</button>
+<p id="status" role="status" style="margin:18px 0">Run checks to inspect the sample.</p>
+<ul id="issues"></ul>
+<a href="https://github.com/Dharti-Raval/A11yLens">Full scanner repository &#8599;</a>
+<script src="axe.min.js"></script>
+<script>
+const byId=id=>document.getElementById(id);
+const shop=byId('shop'),fix=byId('fix'),scan=byId('scan'),gift=byId('gift'),caption=byId('caption');
+let fixed=false;
+function render(){
+  if(fixed)gift.alt='Gift box';else gift.removeAttribute('alt');
+  caption.hidden=!fixed;
+  if(fixed)caption.htmlFor='email';else caption.removeAttribute('for');
+  fix.textContent=fixed?'Reset sample':'Apply fixes';
+}
+async function check(){
+  scan.disabled=fix.disabled=true;
+  byId('status').textContent='Checking the shop...';
+  byId('issues').replaceChildren();
+  try{
+    shop.inert=false;
+    const r=await axe.run(shop,{runOnly:{type:'rule',values:['image-alt','label']}});
+    byId('status').textContent=r.violations.length+' violations, '+r.passes.length+' rules passed, '+r.incomplete.length+' need review.';
+    for(const v of r.violations){
+      const li=document.createElement('li');
+      li.textContent=v.help;
+      byId('issues').append(li);
+    }
+    fix.disabled=false;
+  }catch(e){byId('status').textContent='Checks unavailable. Reload to try again.'}
+  finally{shop.inert=true;scan.disabled=false}
+}
+render();
+scan.onclick=check;
+fix.onclick=()=>{fixed=!fixed;render();check()};
+</script></main></body></html>
