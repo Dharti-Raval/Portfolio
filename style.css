@@ -252,3 +252,18 @@ h1{font-size:clamp(43px,13vw,68px);margin-bottom:16px}
 .proj-content{gap:16px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.paper{padding:clamp(22px,4vw,50px);background:#e7f1ec;border-left:4px solid var(--red);margin-bottom:30px}
+.paper h3{font-size:clamp(26px,3vw,40px);max-width:36ch;margin-top:14px}
+.paper p,.team p,.extras p,.acc-content p{color:var(--sub);font-size:15px;line-height:1.75;max-width:80ch;margin-bottom:14px}
+.paper p:first-of-type{font-size:14px}
+.acc-org{display:block}
+.acc-date{min-width:138px}
+.acc-content{padding-left:178px}
+.acc-arrow{margin-right:10px}
+.team,.extras>div{border-top:1px solid #b5c8c2;padding-top:20px}
+.team h4,.extras h3{font:400 25px/1.2 var(--serif);margin:10px 0}
+.extras{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:42px}
+.hero-cta .btn{padding-inline:18px}
+@media(max-width:800px){.acc-content{padding-left:0}.extras{grid-template-columns:1fr}}
+@media(max-width:680px){.hero-cta .btn{padding-inline:12px;font-size:11px}.hero-cta .btn-dark{width:100%;max-width:320px}.acc-date{min-width:0}.team small{letter-spacing:.06em}}

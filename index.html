@@ -6,7 +6,7 @@
 <title>Dharti Raval | Mathematics &amp; Scientific Computing</title>
 <meta name="description" content="Dharti Raval's research and software in graph theory, Bayesian inference and machine learning. Explore six interactive projects.">
 <link rel="canonical" href="https://dharti-raval.github.io/Portfolio/">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=research">
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet"/>
@@ -17,9 +17,9 @@
 <a class="nav-name" href="#hero"><b>DR</b> Dharti Raval</a>
 <button aria-controls="links" aria-expanded="false">Menu</button>
 <ul id="links" class="nav-links">
+    <li><a href="#research">Research</a></li>
     <li><a href="#projects">Projects</a></li>    <li><a href="#about">About</a></li>
     <li><a href="#education">Education</a></li>
-    <li><a href="#research">Research</a></li>
     <li><a href="#certs">Certificates</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -30,14 +30,47 @@
 <div class="hero-left">
 <p class="hero-tag">Mathematics &amp; scientific computing</p>
 <h1>Dharti <em>Raval</em></h1>
-<p class="hero-bio">I study mathematics at SVNIT Surat and data science and AI at IIT Guwahati. I build tools to explore how graphs, probability and machine learning shape decisions.</p>
-<div class="hero-cta"><a class="btn btn-dark" href="#projects">Explore projects &#8595;</a><a class="btn btn-ghost" href="https://github.com/Dharti-Raval">GitHub &#8599;</a></div>
+<p class="hero-bio">I study mathematics at SVNIT Surat and data science and AI at IIT Guwahati. My research connects finite groups with graph theory. I also build machine learning models for scientific problems, from optical sensors to astronomical light curves.</p>
+<div class="hero-cta"><a class="btn btn-dark" href="#research">Research &amp; paper &darr;</a><a class="btn btn-ghost" href="#projects">Explore projects &#8595;</a><a class="btn btn-ghost" href="https://github.com/Dharti-Raval">GitHub &#8599;</a></div>
 </div>
 <div class="hero-right">
 <svg class="orbits" viewBox="0 0 500 490" aria-hidden="true"><ellipse cx="250" cy="245" rx="233" ry="156" transform="rotate(-45 250 245)"/><ellipse cx="250" cy="245" rx="233" ry="156" transform="rotate(-39 250 245)"/><ellipse cx="250" cy="245" rx="233" ry="156" transform="rotate(-33 250 245)"/><ellipse cx="250" cy="245" rx="233" ry="156" transform="rotate(-27 250 245)"/><ellipse cx="250" cy="245" rx="233" ry="156" transform="rotate(-21 250 245)"/><ellipse cx="250" cy="245" rx="233" ry="156" transform="rotate(-15 250 245)"/><ellipse cx="250" cy="245" rx="233" ry="156" transform="rotate(-9 250 245)"/><ellipse cx="250" cy="245" rx="233" ry="156" transform="rotate(-3 250 245)"/><ellipse cx="250" cy="245" rx="233" ry="156" transform="rotate(3 250 245)"/><ellipse cx="250" cy="245" rx="233" ry="156" transform="rotate(9 250 245)"/><ellipse cx="250" cy="245" rx="233" ry="156" transform="rotate(15 250 245)"/><ellipse cx="250" cy="245" rx="233" ry="156" transform="rotate(21 250 245)"/><ellipse cx="250" cy="245" rx="233" ry="156" transform="rotate(27 250 245)"/><ellipse cx="250" cy="245" rx="233" ry="156" transform="rotate(33 250 245)"/><ellipse cx="250" cy="245" rx="233" ry="156" transform="rotate(39 250 245)"/><ellipse cx="250" cy="245" rx="233" ry="156" transform="rotate(45 250 245)"/><ellipse cx="250" cy="245" rx="233" ry="156" transform="rotate(51 250 245)"/><ellipse cx="250" cy="245" rx="233" ry="156" transform="rotate(57 250 245)"/><ellipse cx="250" cy="245" rx="233" ry="156" transform="rotate(63 250 245)"/><ellipse cx="250" cy="245" rx="233" ry="156" transform="rotate(69 250 245)"/></svg>
 <img class="hero-photo" src="portrait.jpg" alt="Dharti Raval" fetchpriority="high">
 </div>
 </section>
+<section id="research">
+<div class="sec-header"><h2 class="sec-title">Research</h2><div class="sec-line"></div></div>
+<div class="paper">
+<small>Peer-reviewed publication &middot; 2026</small>
+<h3>Machine Learning Regression-Driven Plasmonic Nanograting Gas Sensor</h3>
+<p><cite>IEEE Transactions on Plasma Science</cite> &middot; 54 (6), 3097&ndash;3104</p>
+<p>I co-authored this paper as part of my work with the Applied Photonics Lab at NIT Karnataka. I trained a regression model to predict the optical response of a waveguide sensor, reducing the need to repeat expensive simulations.</p>
+<a href="https://doi.org/10.1109/TPS.2026.3690253">View paper on IEEE Xplore &#8599;</a>
+</div>
+<div class="accordion-list">
+<details class="acc-item" id="acc-3">
+<summary class="acc-header"><span class="acc-left"><span class="acc-date">May &ndash; Jul 2026</span>
+<span><span class="acc-title">Computational group theory</span><span class="acc-org">Research intern &middot; IIT Jodhpur &middot; Department of Mathematics</span></span></span><i class="acc-arrow" aria-hidden="true">+</i></summary>
+<div class="acc-content"><p>Advised by Dr. Dilpreet Kaur</p><ul class="acc-points"><li>I built a GAP and GRAPE pipeline for a collection of 195 groups of orders 32, 243 and 3,125. For each non-abelian group, the graph connects pairs of noncentral elements that commute.</li><li>I implemented Bron&ndash;Kerbosch clique search, backtracking for graph coloring and a reduction based on twin vertices. I also computed connectivity, diameter, radius and metric dimension.</li><li>I built a separate Python workflow with NetworkX, SciPy and NumPy to check results, then organized 178 analyzed cases into datasets and a technical report.</li></ul></div>
+</details>
+<details class="acc-item" id="acc-1">
+<summary class="acc-header"><span class="acc-left"><span class="acc-date">Dec 2025</span>
+<span><span class="acc-title">Graph algorithms</span><span class="acc-org">Research intern &middot; DA-IICT Gandhinagar</span></span></span><i class="acc-arrow" aria-hidden="true">+</i></summary>
+<div class="acc-content"><p>Advised by Dr. Sunitha V</p><ul class="acc-points"><li>I designed algorithms to derive incidence, Laplacian, distance and path matrices from adjacency matrices and proved why the constructions work.</li><li>I studied how Laplacian eigenvalues relate to connectivity and used Python to compare computations on sparse and dense graphs.</li></ul></div>
+</details>
+<details class="acc-item" id="acc-2">
+<summary class="acc-header"><span class="acc-left"><span class="acc-date">Dec 2024 &ndash; Jan 2025</span>
+<span><span class="acc-title">Machine learning for photonics</span><span class="acc-org">Research intern &middot; NIT Karnataka, Surathkal &middot; Applied Photonics Lab</span></span></span><i class="acc-arrow" aria-hidden="true">+</i></summary>
+<div class="acc-content"><p>Advised by Dr. Mandeep Singh</p><ul class="acc-points"><li>I used feature selection, cross-validation and hyperparameter tuning to train a multilayer perceptron on simulations of a silicon carbide plasmonic waveguide.</li><li>On the held-out test set, the model achieved R&sup2; = 0.9685 and RMSE = 0.0145. I examined residuals across normalized parameter sweeps to check where the model made errors.</li></ul></div>
+</details>
+</div>
+<h3>Team research</h3>
+<div class="edu-grid">
+<div class="team"><small>SemEval 2027 &middot; Task 6</small><h4>Visual question answering in Italian</h4>
+<p>With Team BREAK, I established a zero-shot baseline on 825 development examples for MMCultureQA using Qwen2.5-VL-3B-Instruct. I checked that every example had a prediction and that the IDs matched before scoring.</p></div>
+<div class="team"><small>ISRO Bharatiya Antariksh Hackathon 2026</small><h4>Exoplanet detection</h4>
+<p>Our team combined XGBoost and neural networks to identify exoplanet candidates in noisy TESS light curves. I helped design a ranking score that accounts for model agreement, confidence and physical consistency.</p></div>
+</div></section>
 <section id="projects">
 <div class="sec-header"><h2 class="sec-title">Selected projects</h2><div class="sec-line"></div><small>01 &ndash; 06</small></div>
 <div class="cards">
@@ -84,8 +117,12 @@
   <div class="actions"><a href="a11ylens.html" aria-label="Live demo of A11yLens">Live demo &#8599;</a><a href="https://github.com/Dharti-Raval/A11yLens" aria-label="A11yLens repository">Repository &#8599;</a></div>
  </article>
 </div>
+<div class="extras">
+<div><small>Python library</small><h3>GraphAlgo</h3><p>I built a reusable graph theory library to explore graph representations, matrix methods and ways to check algorithm results.</p><a href="https://dharti-raval.github.io/GraphAlgo-website/">Explore GraphAlgo &#8599;</a></div>
+<div><small>Productivity</small><h3>StudyFlow</h3><p>Plan deadlines, run focus sessions and track study streaks in an offline-first planner that stores data in your browser.</p><a href="https://dharti-raval.github.io/StudyFlow-Smart-Study-Planner/">Open StudyFlow &#8599;</a></div>
+</div>
 <p class="note">BayesBench and RepoMind can take a minute to start after inactivity.</p>
-<details><summary>More work &middot; Finite group analysis and energy forecasting</summary>
+<details><summary>Project notes &middot; Finite groups and energy forecasting</summary>
   <div class="proj-grid">
 
     <details class="proj-item" id="proj-1"><summary class="proj-trigger">
@@ -137,7 +174,7 @@
         </div>
       </summary><div class="proj-body">
         <div class="proj-content">
-          <div class="proj-desc"><a href="https://github.com/Dharti-Raval/Energy_Consumption_Forecasting" target="_blank" rel="noopener" class="proj-link">View project ↗</a>
+          <div class="proj-desc"><a class="proj-link" href="https://dharti-raval.github.io/Energy_Consumption_Forecasting/">Live demo &#8599;</a> <a href="https://github.com/Dharti-Raval/Energy_Consumption_Forecasting" target="_blank" rel="noopener" class="proj-link">View project ↗</a>
             <p>Built a complete time-series forecasting pipeline on hourly household power consumption data (~47k timesteps from the UCI dataset). Engineered a rich temporal feature space: lag features at 1h/24h/168h/336h horizons, rolling mean and standard deviation windows, cyclical trigonometric time encodings, first and seasonal differencing, and weekend indicators.</p>
             <p>Tuned XGBoost via time-series cross-validation (TimeSeriesSplit) and RandomizedSearchCV. Designed Bidirectional LSTM networks with batch normalization, dropout regularization, early stopping, and adaptive learning rate scheduling. Combined model outputs through a learned linear ensemble achieving lower RMSE/MAE and higher R² than either model individually.</p>
             <p>Conducted SHAP-based feature attribution, seasonal decomposition (weekly periodicity analysis), and residual distribution analysis. Generated 7-day and 30-day multi-step autoregressive forecasts and identified peak-hour consumption patterns from decomposed trend components.</p>
@@ -173,10 +210,11 @@
 <div class="about-text">
 <p>What should an edge represent? In ColorSlot, two exams are connected if a student takes both. In a Cayley graph, an edge represents multiplication by a generator.</p>
 <p>That choice changes what I can learn from the graph. One helps me schedule exams without conflicts. The other makes the structure of a finite group visible.</p>
-<p>My research interests include graph algorithms, spectral methods, abstract algebra and neural networks.</p></div>
+<p>At IIT Jodhpur, I studied a third kind of edge. Two noncentral elements of a group are adjacent when they commute. I used these graphs to compare groups through their cliques, distances and coloring patterns.</p></div>
 <div class="skills">
-<h3>Scientific computing</h3><p>Python, NumPy, SciPy, scikit-learn, Jupyter, Plotly</p>
-<h3>Software engineering</h3><p>JavaScript, FastAPI, Flask, Streamlit, Playwright, pytest, GitHub Actions</p>
+<h3>Mathematical computing</h3><p>Python, C, C++, GAP, GRAPE, NetworkX, NumPy, SciPy, LaTeX</p>
+<h3>Machine learning</h3><p>scikit-learn, XGBoost, PyTorch, TensorFlow, Hugging Face Transformers, SHAP</p>
+<h3>Software engineering</h3><p>SQL, JavaScript, FastAPI, Flask, Streamlit, Playwright, pytest, Docker, GitHub Actions</p>
 </div></div></section>
 <!-- EDUCATION -->
 <section id="education">
@@ -187,13 +225,13 @@
   </div>
   <div class="edu-grid">
     <div class="edu-card">
-      <div class="edu-year">2024 - 2029</div>
+      <div class="edu-year">2024 &ndash; May 2027 (expected)</div>
       <div class="edu-inst">Sardar Vallabhbhai National Institute of Technology</div>
-      <div class="edu-degree">Integrated M.Sc. in Mathematics</div>
+      <div class="edu-degree">B.Sc. in Mathematics &middot; Early exit from the integrated M.Sc. programme</div>
       <div class="edu-loc">SVNIT Surat &nbsp;·&nbsp; Surat, Gujarat</div>
     </div>
     <div class="edu-card">
-      <div class="edu-year">2024 - 2028</div>
+      <div class="edu-year">2024 &ndash; 2028 (expected)</div>
       <div class="edu-inst">Indian Institute of Technology Guwahati</div>
       <div class="edu-degree">B.Sc. (Hons) in Data Science &amp; Artificial Intelligence</div>
       <div class="edu-loc">IIT Guwahati &nbsp;·&nbsp; Guwahati, Assam</div>
@@ -201,62 +239,6 @@
   </div>
 </section>
 
-<!-- RESEARCH -->
-<section id="research">
-  <div class="sec-header">
-    <span class="sec-num">03</span>
-    <h2 class="sec-title">Research</h2>
-    <div class="sec-line"></div>
-  </div>
-  <div class="accordion-list">
-
-    <details class="acc-item" id="acc-1"><summary class="acc-header">
-        <div class="acc-left">
-          <span class="acc-date">Dec 2025</span>
-          <div class="acc-title-wrap">
-            <div class="acc-title">Research Intern — Graph Algorithms</div>
-            <div class="acc-org">DA-IICT Gandhinagar &nbsp;·&nbsp; Under Dr. Sunitha V &nbsp;·&nbsp; 1 month</div>
-          </div>
-        </div>
-        <i class="acc-arrow">+</i>
-      </summary><div class="acc-body">
-        <div class="acc-content">
-          <ul class="acc-points">
-            <li>Worked on advanced topics in graph theory, focusing on matrix representations. Designed algorithms to systematically derive incidence, Laplacian, distance, and path matrices from adjacency data.</li>
-            <li>Established correctness through mathematical proof arguments covering degree structure, connectivity, and path-based graph properties.</li>
-            <li>Analyzed spectral properties including Laplacian eigenvalues and graph invariants. Established theoretical connections between matrix-algebraic structure and graph-topological properties such as connectivity, degree distribution, and structural classification.</li>
-            <li>Explored efficiency aspects of matrix-based graph computations and studied algorithmic complexity considerations. Strengthened understanding of spectral graph theory and linear algebraic methods in graph analysis.</li>
-            <li>Implemented matrix-based graph analysis pipelines in Python and validated results through mathematical reasoning.</li>
-          </ul>
-        </div>
-      </div>
-</details>
-
-    <details class="acc-item" id="acc-2"><summary class="acc-header">
-        <div class="acc-left">
-          <span class="acc-date">Dec 2024 – Jan 2025</span>
-          <div class="acc-title-wrap">
-            <div class="acc-title">Machine Learning Research Intern</div>
-            <div class="acc-org">NIT Karnataka, Applied Photonics Lab, Dept. of ECE &nbsp;·&nbsp; Under Dr. Mandeep Singh</div>
-          </div>
-        </div>
-        <i class="acc-arrow">+</i>
-      </summary><div class="acc-body">
-        <div class="acc-content">
-          <ul class="acc-points">
-            <li>Project: Application of Machine Learning Algorithms in Photonic Devices. Studied research literature on photonic waveguide systems and the underlying physical and mathematical models.</li>
-            <li>Built an end-to-end ML pipeline — data preprocessing, feature selection, model training, cross-validation, hyperparameter tuning, and evaluation — to approximate photonic waveguide device performance and reduce dependence on computationally expensive numerical simulations.</li>
-            <li>Implemented regression models using Python, NumPy, scikit-learn, and deep learning frameworks. Experimented with neural network architectures and custom loss functions.</li>
-            <li>Evaluated models using RMSE, MAE, and R² metrics. Applied residual analysis and spectral data interpretation to validate model behavior against physical constraints.</li>
-            <li>Contributed to improving design efficiency and minimizing computational cost through data-driven modeling. Gained experience integrating mathematical modeling, research methodology, and AI-based optimization.</li>
-          </ul>
-        </div>
-      </div>
-</details>
-
-  </div>
-</section>
-<!-- CERTIFICATIONS -->
 <section id="certs">
   <div class="sec-header">
     <span class="sec-num">05</span>
@@ -264,6 +246,8 @@
     <div class="sec-line"></div>
   </div>
   <div class="certs-grid">
+<a class="cert-card" href="https://www.coursera.org/account/accomplishments/specialization/JQZ9ROMM7F5N"><div class="cert-issuer">Stanford University</div><div class="cert-name">Algorithms Specialization</div><div class="cert-view">June 2026 &middot; View credential &#8599;</div></a>
+<div class="cert-card"><div class="cert-issuer">Infosys Springboard</div><div class="cert-name">Natural Language Processing for Developers</div><div class="cert-view">July 2026</div></div>
     <a href="https://coursera.org/share/2fd77bf733fb0d1f55d87b1b1aab8433" target="_blank" rel="noopener" class="cert-card">
       <div class="cert-issuer">Stanford University</div>
       <div class="cert-name">Introduction to Mathematical Thinking</div>
