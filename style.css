@@ -280,3 +280,24 @@ h1{font-size:clamp(43px,13vw,68px);margin-bottom:16px}
 #research .acc-header:focus-visible{outline:2px solid var(--red);outline-offset:4px}
 @media(max-width:800px){.acc-date{flex:auto}#research .acc-content{padding-left:0}}
 @media(max-width:680px){.acc-arrow{margin:0 2px 0 10px}.contribution{font-size:14px}}
+
+h1,.author{font-weight:700}
+.author{color:var(--ink)}
+#publication,#graphalgo{scroll-margin-top:90px}
+.feature-label,.library-links{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.feature-label strong{background:var(--red);color:white;letter-spacing:.09em;text-transform:uppercase;font-size:12px;padding:6px 12px;border-radius:4px}
+#graphalgo{display:grid;grid-template-columns:1.6fr 1fr;align-items:center;gap:32px;padding:clamp(22px,3vw,42px);margin-bottom:24px;border-radius:10px;background:var(--ink);color:white}
+#graphalgo .feature-label strong{background:#f5c98a;color:var(--ink)}
+#graphalgo small{color:#c9e3da}
+#graphalgo h3{font-size:clamp(36px,4vw,52px);margin:16px 0 10px}
+#graphalgo p{font-size:15px;line-height:1.75;color:#e4efea;max-width:66ch}
+#graphalgo a{color:white}
+.library-links{margin-top:12px;gap:0 22px}
+#graphalgo a:first-child{color:#f5c98a}
+.install{border:1px solid #4b706a;background:#0b2425;border-radius:8px;padding:20px;min-width:0}
+.install code{display:block;color:#fff;font-size:14px;margin-top:10px;overflow-wrap:anywhere;user-select:all}
+.extras{grid-template-columns:1fr}
+.extras p{max-width:85ch}
+@media(max-width:960px){#graphalgo{grid-template-columns:1fr;gap:16px}}
+@media(max-width:480px){.install{padding:14px}.feature-label{gap:9px}.feature-label small{letter-spacing:.06em}}
+.library-links a::after{content:"";width:10px;height:10px;margin-left:6px;background:currentColor;clip-path:polygon(10% 0,100% 0,100% 90%,84% 90%,84% 28%,12% 100%,0 88%,72% 16%,10% 16%)}

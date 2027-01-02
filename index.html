@@ -6,10 +6,10 @@
 <title>Dharti Raval | Mathematics &amp; Scientific Computing</title>
 <meta name="description" content="Dharti Raval’s research at IIT Jodhpur, DA-IICT and NIT Karnataka, her IEEE publication on photonic sensors, and software for computational mathematics.">
 <link rel="canonical" href="https://dharti-raval.github.io/Portfolio/">
-<link rel="stylesheet" href="style.css?v=experience2">
+<link rel="stylesheet" href="style.css?v=published">
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Crimson+Pro:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,700&display=swap" rel="stylesheet"/>
 </head>
 <body>
 <a class="skip" href="#projects">Skip to projects</a>
@@ -40,10 +40,10 @@
 </section>
 <section id="research">
 <div class="sec-header"><h2 class="sec-title">Research experience</h2><div class="sec-line"></div></div>
-<div class="paper">
-<small>Peer-reviewed publication &middot; 2026</small>
+<div class="paper" id="publication">
+<div class="feature-label"><strong>Publication</strong><small>Peer-reviewed &middot; 2026</small></div>
 <h3>Machine Learning Regression-Driven Plasmonic Nanograting Gas Sensor</h3>
-<p>Sahana C, Hiteshwari Patel, Raval Dhartiben Mukeshbhai, Umesh Kumar Tiwari, Mandeep Singh<br><cite>IEEE Transactions on Plasma Science</cite> &middot; 54 (6), 3097&ndash;3104</p>
+<p>Sahana C, Hiteshwari Patel, <strong class="author">Raval Dhartiben Mukeshbhai</strong>, Umesh Kumar Tiwari, Mandeep Singh<br><cite>IEEE Transactions on Plasma Science</cite> &middot; 54 (6), 3097&ndash;3104</p>
 <p><strong>How much can we learn about a sensor design before running another optical simulation?</strong> In this paper, my co-authors and I studied a plasmonic nanograting gas sensor. My contribution at NIT Karnataka’s Applied Photonics Lab was to learn the relationship between design parameters and the waveguide’s optical response from simulation data.</p>
 <p>I trained and evaluated a multilayer perceptron as a surrogate for the numerical model. On held-out simulations, it achieved <strong>R² = 0.9685</strong> and <strong>RMSE = 0.0145</strong>. I also examined where the predictions deviated from the simulations across the design range.</p>
 <a href="https://doi.org/10.1109/TPS.2026.3690253">View paper on IEEE Xplore &#8599;</a>
@@ -93,7 +93,23 @@
 </div>
 </section>
 <section id="projects">
-<div class="sec-header"><h2 class="sec-title">Selected projects</h2><div class="sec-line"></div><small>01 &ndash; 06</small></div>
+<div class="sec-header"><h2 class="sec-title">Selected projects</h2><div class="sec-line"></div></div>
+<div id="graphalgo" aria-labelledby="graphalgo-title" role="region">
+  <div>
+    <div class="feature-label"><strong>Published on PyPI</strong><small>Python library</small></div>
+    <h3 id="graphalgo-title">GraphAlgo</h3>
+    <p>I built and published <code>graphalgo-library</code> for exploring graph theory in Python. I implemented the core algorithms using only the standard library. You can construct graph matrices, compute shortest paths and render SVG diagrams to inspect the results.</p>
+    <div class="library-links">
+      <a href="https://pypi.org/project/graphalgo-library/">View on PyPI</a>
+      <a href="https://dharti-raval.github.io/GraphAlgo-website/">Explore GraphAlgo</a>
+      <a href="https://github.com/Dharti-Raval/GraphAlgo">GitHub</a>
+    </div>
+  </div>
+  <div class="install">
+    <small>Development release &middot; Python 3.11+</small>
+    <code>pip install --pre graphalgo-library</code>
+  </div>
+</div>
 <div class="cards">
  <article>
   <header><svg width="48" height="44" viewBox="0 0 48 44" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 33C12 33 12 6 22 6S32 33 46 33 M2 33C20 33 20 15 30 15S38 33 46 33"/></svg><small>Bayesian inference</small></header>
@@ -139,7 +155,7 @@
  </article>
 </div>
 <div class="extras">
-<div><small>Python library</small><h3>GraphAlgo</h3><p>I published a Python library for graph algorithms, matrix construction and graph transformations. I implemented the core using the standard library so readers can follow the computations directly. The library also exports graphs and renders SVG diagrams for inspecting the results.</p><a href="https://dharti-raval.github.io/GraphAlgo-website/">Explore GraphAlgo &#8599;</a></div>
+
 <div><small>Productivity</small><h3>StudyFlow</h3><p>I designed an offline study planner that links focus sessions to tasks and subjects. Students can organize deadlines on a calendar, record Pomodoro sessions and review daily goals and study streaks. The application runs in vanilla JavaScript and saves its data in the browser.</p><a href="https://dharti-raval.github.io/StudyFlow-Smart-Study-Planner/">Open StudyFlow &#8599;</a></div>
 </div>
 <p class="note">BayesBench and RepoMind can take a minute to start after inactivity.</p>
