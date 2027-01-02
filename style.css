@@ -267,3 +267,16 @@ h1{font-size:clamp(43px,13vw,68px);margin-bottom:16px}
 .hero-cta .btn{padding-inline:18px}
 @media(max-width:800px){.acc-content{padding-left:0}.extras{grid-template-columns:1fr}}
 @media(max-width:680px){.hero-cta .btn{padding-inline:12px;font-size:11px}.hero-cta .btn-dark{width:100%;max-width:320px}.acc-date{min-width:0}.team small{letter-spacing:.06em}}
+
+/* Keep the contribution readable before the technical notes are expanded. */
+#research .acc-title{display:block;font-size:clamp(23px,2.1vw,30px);color:var(--ink)}
+#research .acc-org{font-size:13px;line-height:1.6;letter-spacing:.01em;color:var(--red)}
+.contribution{display:block;max-width:74ch;margin-top:12px;font-size:15px;line-height:1.7;color:var(--sub)}
+#research .acc-content p{max-width:74ch;margin-bottom:18px}
+#research .acc-content h4{font:600 15px/1.5 var(--sans);color:var(--ink);margin-bottom:4px}
+#research .advisor{font-style:italic}
+.acc-date{flex:0 0 138px}
+.acc-left{min-width:0}
+#research .acc-header:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+@media(max-width:800px){.acc-date{flex:auto}#research .acc-content{padding-left:0}}
+@media(max-width:680px){.acc-arrow{margin:0 2px 0 10px}.contribution{font-size:14px}}
